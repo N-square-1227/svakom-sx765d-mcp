@@ -1,0 +1,2 @@
+websockets>=14.0
+mcp>=1.13.0
