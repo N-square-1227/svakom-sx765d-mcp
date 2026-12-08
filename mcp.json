@@ -1,0 +1,9 @@
+{
+  "schema_version": "v1",
+  "name": "svakom-sx765d",
+  "version": "1.0.0",
+  "description": "SVAKOM SX765D 吻雀 Pro - AI 远程控制 MCP 插件",
+  "homepage": "https://github.com/N-square-1227/svakom-sx765d-mcp",
+  "license": "MIT",
+  "main": "svakom_mcp"
+}
