@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "svakom-sx765d-mcp"
+version = "1.0.0"
+authors = [{name = "svakom-community"}]
+description = "SVAKOM SX765D 吻雀 Pro 远程控制 MCP - 支持吮吸、震动、双通道和停止功能"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.13.0",
+    "websockets>=14.0",
+]
+
+[project.scripts]
+svakom-sx765d = "svakom_mcp:main"
